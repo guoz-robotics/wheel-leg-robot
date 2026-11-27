@@ -1,0 +1,13 @@
+outputs/
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+python_deps/
+*.raw
+*.log
+*.bak
+~$*
+Thumbs.db
+.DS_Store
