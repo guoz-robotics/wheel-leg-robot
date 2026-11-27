@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.epro2 binary
+*.docx binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
