@@ -1,0 +1,465 @@
+{
+  "assumptions": "Point mass, symmetric vertical motion, massless links; no validated motor curve",
+  "active_design": {
+    "mass_kg": 1.3,
+    "geometry_mm": [
+      35,
+      100,
+      60
+    ],
+    "length_limits_mm": [
+      75,
+      120
+    ],
+    "joint_motor": "4310 60T 32KV",
+    "wheel_diameter_mm": 50,
+    "wheel_motor": "2808 125KV 85g",
+    "wheel_stall_torque_Nm": 0.1,
+    "continuous_torque_verified": false,
+    "jump_acceptance": "minimum clearance of both tires above ground",
+    "calculated_jump_height": "COM rise after takeoff",
+    "rolling_coefficient_assumed": 0.02
+  },
+  "jumps": [
+    {
+      "name": "active_4310",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3,
+      "height_m": 0,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 6.376500000000001,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.13883317395280104,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.21657975136636962,
+      "per_motor_static_max_Nm": 0.13883317395280104,
+      "per_motor_peak_rpm": 0.0,
+      "per_motor_peak_mechanical_W": 0.0,
+      "ideal_push_time_s": null,
+      "mechanical_energy_J": 0.5738850000000001,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "active_4310",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3,
+      "height_m": 0.01,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 7.793500000000001,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.16968499038675683,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.26470858500334066,
+      "per_motor_static_max_Nm": 0.13883317395280104,
+      "per_motor_peak_rpm": 132.0335618026123,
+      "per_motor_peak_mechanical_W": 1.7260447277989353,
+      "ideal_push_time_s": 0.2031856384435789,
+      "mechanical_energy_J": 0.7014150000000001,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "active_4310",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3,
+      "height_m": 0.02,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 9.210500000000001,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.20053680682071262,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.3128374186403117,
+      "per_motor_static_max_Nm": 0.13883317395280104,
+      "per_motor_peak_rpm": 186.72365378968053,
+      "per_motor_peak_mechanical_W": 2.884813293009619,
+      "ideal_push_time_s": 0.1436739427831727,
+      "mechanical_energy_J": 0.8289450000000002,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "active_4310",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3,
+      "height_m": 0.03,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 10.627500000000001,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.2313886232546684,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.3609662522772827,
+      "per_motor_static_max_Nm": 0.13883317395280104,
+      "per_motor_peak_rpm": 228.6888373464099,
+      "per_motor_peak_mechanical_W": 4.076723406387476,
+      "ideal_push_time_s": 0.11730928305086626,
+      "mechanical_energy_J": 0.9564750000000001,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "active_4310",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3,
+      "height_m": 0.05,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 13.461500000000001,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.29309225612257994,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.4572239195512247,
+      "per_motor_static_max_Nm": 0.13883317395280104,
+      "per_motor_peak_rpm": 295.23601950206074,
+      "per_motor_peak_mechanical_W": 6.66650122979157,
+      "ideal_push_time_s": 0.0908673799223074,
+      "mechanical_energy_J": 1.2115350000000003,
+      "derivative_check_max_error": 8.519400462869697e-12
+    }
+  ],
+  "geometry": [
+    {
+      "length_mm": 75,
+      "right_angle_deg": -1.646713815560253,
+      "J_m_per_rad": 0.017062797133495906
+    },
+    {
+      "length_mm": 80,
+      "right_angle_deg": 6.278311380136911,
+      "J_m_per_rad": 0.019022835982465253
+    },
+    {
+      "length_mm": 90,
+      "right_angle_deg": 20.376590041043997,
+      "J_m_per_rad": 0.021323357495590334
+    },
+    {
+      "length_mm": 100,
+      "right_angle_deg": 33.60322642766085,
+      "J_m_per_rad": 0.02168076794130292
+    },
+    {
+      "length_mm": 110,
+      "right_angle_deg": 47.217825159929944,
+      "J_m_per_rad": 0.020077841889239886
+    },
+    {
+      "length_mm": 120,
+      "right_angle_deg": 62.938809706781846,
+      "J_m_per_rad": 0.01601793580092734
+    }
+  ],
+  "wheel_cases": [
+    {
+      "acceleration_mps2": 0,
+      "slope_deg": 0,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.00318825,
+      "torque_with_1p5_margin_Nm": 0.004782375
+    },
+    {
+      "acceleration_mps2": 0.5,
+      "slope_deg": 0,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.011313250000000002,
+      "torque_with_1p5_margin_Nm": 0.016969875000000002
+    },
+    {
+      "acceleration_mps2": 1,
+      "slope_deg": 0,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.01943825,
+      "torque_with_1p5_margin_Nm": 0.029157375
+    },
+    {
+      "acceleration_mps2": 2,
+      "slope_deg": 0,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.035688250000000005,
+      "torque_with_1p5_margin_Nm": 0.05353237500000001
+    },
+    {
+      "acceleration_mps2": 4.905,
+      "slope_deg": 0,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.08289450000000001,
+      "torque_with_1p5_margin_Nm": 0.12434175000000001
+    },
+    {
+      "acceleration_mps2": 0,
+      "slope_deg": 5,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.01706983258695207,
+      "torque_with_1p5_margin_Nm": 0.025604748880428106
+    },
+    {
+      "acceleration_mps2": 0,
+      "slope_deg": 10,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.030821503440870708,
+      "torque_with_1p5_margin_Nm": 0.046232255161306066
+    },
+    {
+      "acceleration_mps2": 1,
+      "slope_deg": 5,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.033319832586952064,
+      "torque_with_1p5_margin_Nm": 0.049979748880428096
+    },
+    {
+      "acceleration_mps2": 2,
+      "slope_deg": 10,
+      "mass_kg": 1.3,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.06332150344087072,
+      "torque_with_1p5_margin_Nm": 0.09498225516130607
+    }
+  ],
+  "budget_mass_jumps": [
+    {
+      "name": "budget_1344p6g",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3446,
+      "height_m": 0.01,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 8.060877,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.1755064908261794,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.27379012568883987,
+      "per_motor_static_max_Nm": 0.14359621976687403,
+      "per_motor_peak_rpm": 132.0335618026123,
+      "per_motor_peak_mechanical_W": 1.7852613392295755,
+      "ideal_push_time_s": 0.2031856384435789,
+      "mechanical_energy_J": 0.72547893,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "budget_1344p6g",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3446,
+      "height_m": 0.02,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 9.526491000000002,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.20741676188548477,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.3235701485413563,
+      "per_motor_static_max_Nm": 0.14359621976687403,
+      "per_motor_peak_rpm": 186.72365378968053,
+      "per_motor_peak_mechanical_W": 2.9837845798313336,
+      "ideal_push_time_s": 0.1436739427831727,
+      "mechanical_energy_J": 0.85738419,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "budget_1344p6g",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3446,
+      "height_m": 0.03,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 10.992105,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.23932703294479007,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.37335017139387255,
+      "per_motor_static_max_Nm": 0.14359621976687403,
+      "per_motor_peak_rpm": 228.6888373464099,
+      "per_motor_peak_mechanical_W": 4.216586378637384,
+      "ideal_push_time_s": 0.11730928305086626,
+      "mechanical_energy_J": 0.98928945,
+      "derivative_check_max_error": 8.519400462869697e-12
+    },
+    {
+      "name": "budget_1344p6g",
+      "geometry_mm": [
+        35,
+        100,
+        60
+      ],
+      "length_limits_mm": [
+        75,
+        120
+      ],
+      "mass_kg": 1.3446,
+      "height_m": 0.05,
+      "stroke_m": 0.045,
+      "per_leg_force_N": 13.923333000000001,
+      "max_J_m_per_rad": 0.021772629805191096,
+      "per_motor_point_mass_peak_Nm": 0.3031475750634008,
+      "per_motor_1p3_force_1p2_margin_Nm": 0.47291021709890524,
+      "per_motor_static_max_Nm": 0.14359621976687403,
+      "per_motor_peak_rpm": 295.23601950206074,
+      "per_motor_peak_mechanical_W": 6.895213502752111,
+      "ideal_push_time_s": 0.0908673799223074,
+      "mechanical_energy_J": 1.25309997,
+      "derivative_check_max_error": 8.519400462869697e-12
+    }
+  ],
+  "budget_mass_wheel_cases": [
+    {
+      "acceleration_mps2": 0,
+      "slope_deg": 0,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.0032976315000000007,
+      "torque_with_1p5_margin_Nm": 0.004946447250000001
+    },
+    {
+      "acceleration_mps2": 0.5,
+      "slope_deg": 0,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.011701381500000002,
+      "torque_with_1p5_margin_Nm": 0.017552072250000002
+    },
+    {
+      "acceleration_mps2": 1,
+      "slope_deg": 0,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.020105131499999998,
+      "torque_with_1p5_margin_Nm": 0.030157697249999997
+    },
+    {
+      "acceleration_mps2": 2,
+      "slope_deg": 0,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.03691263150000001,
+      "torque_with_1p5_margin_Nm": 0.05536894725000001
+    },
+    {
+      "acceleration_mps2": 4.905,
+      "slope_deg": 0,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.08573841900000001,
+      "torque_with_1p5_margin_Nm": 0.12860762850000002
+    },
+    {
+      "acceleration_mps2": 0,
+      "slope_deg": 5,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.01765545915108904,
+      "torque_with_1p5_margin_Nm": 0.026483188726633557
+    },
+    {
+      "acceleration_mps2": 0,
+      "slope_deg": 10,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.031878918097380575,
+      "torque_with_1p5_margin_Nm": 0.04781837714607086
+    },
+    {
+      "acceleration_mps2": 1,
+      "slope_deg": 5,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.03446295915108904,
+      "torque_with_1p5_margin_Nm": 0.051694438726633554
+    },
+    {
+      "acceleration_mps2": 2,
+      "slope_deg": 10,
+      "mass_kg": 1.3446,
+      "radius_m": 0.025,
+      "torque_Nm_per_wheel": 0.06549391809738057,
+      "torque_with_1p5_margin_Nm": 0.09824087714607085
+    }
+  ],
+  "wheel_rotor_inertia_kg_m2": 9.043e-06,
+  "wheel_rpm": [
+    {
+      "speed_mps": 0.5,
+      "rpm": 190.9859317102744
+    },
+    {
+      "speed_mps": 1,
+      "rpm": 381.9718634205488
+    },
+    {
+      "speed_mps": 1.5,
+      "rpm": 572.9577951308232
+    },
+    {
+      "speed_mps": 2.5,
+      "rpm": 954.9296585513721
+    }
+  ],
+  "mass_budget_g": {
+    "joints": 447.6,
+    "wheel_motors": 170,
+    "drivers_encoders": 72,
+    "control_imu": 40,
+    "battery": 200,
+    "structure": 190,
+    "wheels": 60,
+    "bearings_fasteners": 70,
+    "wires_power": 45,
+    "misc": 50
+  },
+  "budget_subtotal_g": 1344.6,
+  "budget_reserve_g": -44.6
+}
